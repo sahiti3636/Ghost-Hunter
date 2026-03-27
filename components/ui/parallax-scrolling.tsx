@@ -59,7 +59,7 @@ export function ParallaxComponent() {
             data-parallax-layer="1"
             className="absolute inset-0 w-full h-full bg-cover bg-center"
             style={{
-              backgroundImage: "url('/shadow-fleet-bg.png')",
+              backgroundImage: "url('/ghost-hunter-bg.png')",
               backgroundPosition: "center",
               backgroundSize: "cover",
             }}
@@ -68,13 +68,13 @@ export function ParallaxComponent() {
           {/* Overlay gradient */}
           <div className="absolute inset-0 bg-gradient-to-b from-transparent via-transparent to-black/40" />
 
-          {/* Shadow Fleet Title */}
+          {/* Ghost Hunter Title */}
           <div
             data-parallax-layer="3"
             className="parallax__layer-title absolute inset-0 flex items-center justify-center top-[-10%]"
           >
             <h1 className="text-[15vw] leading-none font-black text-white text-center drop-shadow-2xl tracking-tighter uppercase">
-              SHADOW FLEET
+              GHOST HUNTER
             </h1>
           </div>
 
@@ -105,7 +105,7 @@ export function ParallaxComponent() {
             onClick={() => router.push("/hunt")}
             className="relative px-10 py-4 text-xl font-bold text-black bg-cyan-400 rounded-lg hover:bg-cyan-300 transition-all duration-300 hover:shadow-lg hover:shadow-cyan-400/50 transform hover:scale-105"
           >
-            Use Shadow Fleet
+            Use Ghost Hunter
           </button>
         </div>
       </section>
